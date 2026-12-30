@@ -1,0 +1,6 @@
+{
+  "name": "Digital Marketing Audit Tool",
+  "description": "Analyze Your Website. Improve Your Visibility. Grow Your Business. Automated SEO, technical, content, performance, and AI search visibility audits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
